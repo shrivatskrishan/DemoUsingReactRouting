@@ -1,7 +1,6 @@
 import React from 'react';
-import 'bootstrap/dist/css/bootstrap.min.css'
 
-const calendar = () => {
+const Calendar = () => {
     return (
         <div>
             <div class="card">
@@ -13,4 +12,4 @@ const calendar = () => {
         </div>
     )
 }
-export default calendar ;
+export default Calendar ;

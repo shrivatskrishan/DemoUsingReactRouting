@@ -1,4 +1,44 @@
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## React Routing Demo
+
+A small React app to practice **client-side routing** with `react-router-dom` (multiple pages + a navigation bar).
+
+### Routes
+
+- `/jobs` — Jobs page (select a job and view its description)
+- `/inbox` — Inbox page
+- `/carrier` — Carrier/Career page
+- `/calendar` — Calendar page
+- `/reports` — Reports page
+
+### Tech stack
+
+- React (Create React App)
+- React Router DOM
+- Bootstrap (global CSS import in `src/index.js`)
+
+## Getting started
+
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Run locally
+
+```bash
+npm start
+```
+
+Open `http://localhost:3000`.
+
+## Rename guide (what to change)
+
+- **npm package name**: `package.json` → `"name": "react-routing-demo"`
+- **Browser tab title + meta**: `public/index.html` → `<title>` and description meta tag
+- **PWA install name**: `public/manifest.json` → `"name"` and `"short_name"`
+
+## Available Scripts
 
 ## Available Scripts
 
